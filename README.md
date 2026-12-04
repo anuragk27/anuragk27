@@ -26,6 +26,10 @@
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
   <img src="https://github.com/user-attachments/assets/a1ad3cf2-2971-42de-982f-b461a8d6681d" />
+  <img src="https://github.com/user-attachments/assets/90df8660-1c12-4dd1-9ae2-895c62528cb0" />
+  <img src="https://github.com/user-attachments/assets/7d005765-2d84-413c-befe-2deade914a5f" />
+  <img src="https://github.com/user-attachments/assets/2ac60d0a-ae69-443d-a600-6c19f8996d15" />
+  <img src="https://github.com/user-attachments/assets/d764c884-3d2d-4938-9f6b-c7f129cda5fc" />
 </p>
 
 ---
