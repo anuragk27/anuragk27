@@ -3,7 +3,7 @@
 
 💻 B.Tech CSE Graduate | Software Developer passionate about building applications and exploring new technologies.
 
-🚀 **Working on:** Full-stack applications using Flutter, Firebase and React.
+🚀 **Working on:** Full-stack applications using Flutter, Firebase.
 
 🤝 **Open to collaborate on:** Interesting projects and Open Source contributions.
 
